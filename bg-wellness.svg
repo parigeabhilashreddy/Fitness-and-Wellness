@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f1c18" />
+      <stop offset="48%" stop-color="#193028" />
+      <stop offset="100%" stop-color="#2a4337" />
+    </linearGradient>
+    <radialGradient id="dawnGlow" cx="76%" cy="38%" r="48%">
+      <stop offset="0%" stop-color="#f2be6b" stop-opacity="0.48" />
+      <stop offset="45%" stop-color="#c85a32" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#193028" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orbCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fae0a8" stop-opacity="0.85" />
+      <stop offset="65%" stop-color="#e39a54" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#e39a54" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="hill1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e382e" stop-opacity="0.82" />
+      <stop offset="100%" stop-color="#11201a" stop-opacity="0.98" />
+    </linearGradient>
+    <linearGradient id="hill2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#14261f" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#0b1511" stop-opacity="1" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#sky)" />
+  <rect width="1600" height="900" fill="url(#dawnGlow)" />
+
+  <!-- Concentric calm breathing aura -->
+  <g transform="translate(1190, 340)">
+    <circle r="330" fill="none" stroke="#f2be6b" stroke-opacity="0.09" stroke-width="1.5" />
+    <circle r="250" fill="none" stroke="#f2be6b" stroke-opacity="0.14" stroke-width="1.5" />
+    <circle r="175" fill="none" stroke="#dce6de" stroke-opacity="0.18" stroke-width="1.5" />
+    <circle r="110" fill="url(#orbCore)" />
+  </g>
+
+  <!-- Layered calm horizon ridges -->
+  <path d="M0,610 C280,530 560,640 880,570 C1180,505 1390,565 1600,520 L1600,900 L0,900 Z" fill="url(#hill1)" />
+  <path d="M0,715 C340,650 670,745 1040,670 C1280,622 1460,680 1600,645 L1600,900 L0,900 Z" fill="url(#hill2)" />
+
+  <!-- Botanical eucalyptus silhouette on right -->
+  <g fill="#0c1713" opacity="0.68">
+    <path d="M1380,900 C1375,720 1395,550 1445,355" stroke="#0c1713" stroke-width="6" fill="none" />
+    <ellipse cx="1395" cy="610" rx="34" ry="15" transform="rotate(-28 1395 610)" />
+    <ellipse cx="1445" cy="575" rx="36" ry="15" transform="rotate(24 1445 575)" />
+    <ellipse cx="1405" cy="510" rx="32" ry="14" transform="rotate(-32 1405 510)" />
+    <ellipse cx="1460" cy="465" rx="34" ry="14" transform="rotate(22 1460 465)" />
+    <ellipse cx="1420" cy="410" rx="28" ry="12" transform="rotate(-26 1420 410)" />
+    <ellipse cx="1465" cy="365" rx="24" ry="11" transform="rotate(18 1465 365)" />
+  </g>
+</svg>
