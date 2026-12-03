@@ -1,3 +1,4 @@
+
 /* VitalRoot — Home Page Styles (Pure CSS3) */
 
 *,
@@ -228,7 +229,7 @@ h1, h2, h3, h4 {
 }
 
 .hero-home {
-  background-image: linear-gradient(105deg, rgba(16, 28, 22, 0.90) 0%, rgba(16, 28, 22, 0.68) 52%, rgba(16, 28, 22, 0.34) 100%), url('https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_jpg/cloudinary-tools-uploads/wtzgatsvotcbvclq5h7u');
+  background-image: linear-gradient(105deg, rgba(16, 28, 22, 0.90) 0%, rgba(16, 28, 22, 0.68) 52%, rgba(16, 28, 22, 0.34) 100%), url('https://images.unsplash.com/photo-1600618528240-fb9fc964b853?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D');
 }
 
 .hero-content {
