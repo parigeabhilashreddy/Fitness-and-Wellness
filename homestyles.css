@@ -228,7 +228,7 @@ h1, h2, h3, h4 {
 }
 
 .hero-home {
-  background-image: linear-gradient(105deg, rgba(16, 28, 22, 0.90) 0%, rgba(16, 28, 22, 0.68) 52%, rgba(16, 28, 22, 0.34) 100%), url('images/hero-home.jpg');
+  background-image: linear-gradient(105deg, rgba(16, 28, 22, 0.90) 0%, rgba(16, 28, 22, 0.68) 52%, rgba(16, 28, 22, 0.34) 100%), url('https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_jpg/cloudinary-tools-uploads/qffjsvonw0w68efndkun');
 }
 
 .hero-content {
@@ -324,10 +324,10 @@ h1, h2, h3, h4 {
   max-width: 440px;
 }
 
-.bg-card-workouts { background-image: url('images/bg-workouts.jpg'); }
-.bg-card-exercises { background-image: url('images/bg-exercises.svg'); }
-.bg-card-nutrition { background-image: url('images/bg-nutrition.jpg'); }
-.bg-card-wellness { background-image: url('images/bg-wellness.svg'); }
+.bg-card-workouts { background-image: url('https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_jpg/cloudinary-tools-uploads/dyhvdtbwvgiqzfxhymrn'); }
+.bg-card-exercises { background-image: url('https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_jpg/cloudinary-tools-uploads/l1u2lp3wjce9salganhu'); }
+.bg-card-nutrition { background-image: url('https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_jpg/cloudinary-tools-uploads/qffjsvonw0w68efndkun'); }
+.bg-card-wellness { background-image: url('https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_jpg/cloudinary-tools-uploads/inebyzur9nllcvwes5l3'); }
 
 /* Content Grids & Cards */
 .grid-4 {
