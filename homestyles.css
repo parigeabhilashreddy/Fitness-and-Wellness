@@ -325,10 +325,10 @@ h1, h2, h3, h4 {
   max-width: 440px;
 }
 
-.bg-card-workouts { background-image: url('https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_jpg/cloudinary-tools-uploads/xv0he2oxbtvcfaauvjnq'); }
-.bg-card-exercises { background-image: url('https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_jpg/cloudinary-tools-uploads/l1u2lp3wjce9salganhu'); }
-.bg-card-nutrition { background-image: url('https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_jpg/cloudinary-tools-uploads/qffjsvonw0w68efndkun'); }
-.bg-card-wellness { background-image: url('https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_jpg/cloudinary-tools-uploads/inebyzur9nllcvwes5l3'); }
+.bg-card-workouts { background-image: url('https://unsplash.com/photos/woman-standing-surrounded-by-exercise-equipment-CQfNt66ttZM'); }
+.bg-card-exercises { background-image: url('https://unsplash.com/photos/man-in-black-t-shirt-and-black-shorts-running-on-road-during-daytime-J154nEkpzlQ'); }
+.bg-card-nutrition { background-image: url('https://unsplash.com/photos/a-pile-of-vegetables-and-eggs-on-a-table-Gxr5vwk1V3k'); }
+.bg-card-wellness { background-image: url('https://unsplash.com/photos/woman-walking-on-pathway-during-daytime-mNGaaLeWEp0'); }
 
 /* Content Grids & Cards */
 .grid-4 {
@@ -423,7 +423,7 @@ h1, h2, h3, h4 {
 }
 
 .bg-band-planner {
-  background-image: linear-gradient(to right, rgba(16, 28, 22, 0.90), rgba(16, 28, 22, 0.70)), url('https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_jpg/cloudinary-tools-uploads/qxgcxbeuniwk6lkmhlyr');
+  background-image: linear-gradient(to right, rgba(16, 28, 22, 0.90), rgba(16, 28, 22, 0.70)), url('https://unsplash.com/photos/a-variety-of-healthy-breakfast-bowls-and-dishes-qk6EjQHVLkY');
 }
 
 /* Page Pager & Footer */
