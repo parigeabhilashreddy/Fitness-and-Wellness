@@ -252,7 +252,7 @@ h1, h2, h3, h4 {
 }
 
 .hero-nutrition {
-  background-image: linear-gradient(105deg, rgba(22, 27, 20, 0.90) 0%, rgba(22, 27, 20, 0.66) 58%, rgba(22, 27, 20, 0.38) 100%), url('images/bg-nutrition.jpg');
+  background-image: linear-gradient(105deg, rgba(22, 27, 20, 0.90) 0%, rgba(22, 27, 20, 0.66) 58%, rgba(22, 27, 20, 0.38) 100%), url('https://unsplash.com/photos/a-pile-of-vegetables-and-eggs-on-a-table-Gxr5vwk1V3k');
 }
 
 .hero-content {
@@ -282,7 +282,7 @@ h1, h2, h3, h4 {
 }
 
 .bg-band-nutrition {
-  background-image: linear-gradient(to right, rgba(22, 27, 20, 0.90), rgba(22, 27, 20, 0.72)), url('images/bg-nutrition.jpg');
+  background-image: linear-gradient(to right, rgba(22, 27, 20, 0.90), rgba(22, 27, 20, 0.72)), url('https://unsplash.com/photos/a-pile-of-vegetables-and-eggs-on-a-table-Gxr5vwk1V3k');
 }
 
 /* Grids & Cards */
