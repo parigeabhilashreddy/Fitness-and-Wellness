@@ -247,7 +247,7 @@ h1, h2, h3, h4 {
 }
 
 .hero-exercises {
-  background-image: linear-gradient(105deg, rgba(15, 24, 19, 0.90) 0%, rgba(15, 24, 19, 0.65) 58%, rgba(15, 24, 19, 0.35) 100%), url('images/bg-exercises.svg');
+  background-image: linear-gradient(105deg, rgba(15, 24, 19, 0.90) 0%, rgba(15, 24, 19, 0.65) 58%, rgba(15, 24, 19, 0.35) 100%), url("https://unsplash.com/photos/man-in-black-t-shirt-and-black-shorts-running-on-road-during-daytime-J154nEkpzlQ");
 }
 
 .hero-content {
