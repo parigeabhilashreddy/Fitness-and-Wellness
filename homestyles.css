@@ -329,6 +329,9 @@ h1, h2, h3, h4 {
 .bg-card-exercises { background-image: url('https://unsplash.com/photos/man-in-black-t-shirt-and-black-shorts-running-on-road-during-daytime-J154nEkpzlQ'); }
 .bg-card-nutrition { background-image: url('https://unsplash.com/photos/a-pile-of-vegetables-and-eggs-on-a-table-Gxr5vwk1V3k'); }
 .bg-card-wellness { background-image: url('https://unsplash.com/photos/woman-walking-on-pathway-during-daytime-mNGaaLeWEp0'); }
+.bg-card{
+  background-size:cover;
+}
 
 /* Content Grids & Cards */
 .grid-4 {
