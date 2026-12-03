@@ -331,6 +331,8 @@ h1, h2, h3, h4 {
 .bg-card-wellness { background-image: url('https://unsplash.com/photos/woman-walking-on-pathway-during-daytime-mNGaaLeWEp0'); }
 .bg-card{
   background-size:cover;
+  height:100vh:
+  width:100vw;
 }
 
 /* Content Grids & Cards */
