@@ -27,23 +27,23 @@ a {
 }
 
 ul, ol {
-  padding-left: 1.25rem;
+  padding-left: 20px;
 }
 
 h1, h2, h3, h4 {
   font-family: Georgia, 'Times New Roman', serif;
   line-height: 1.2;
   font-weight: 600;
-  letter-spacing: -0.015em;
+  letter-spacing: -0.5px;
 }
 
 .container {
-  width: min(100% - 2.5rem, 1180px);
+  width: min(100% - 40px, 1180px);
   margin-inline: auto;
 }
 
 .section {
-  padding: 4.5rem 0;
+  padding: 72px 0;
 }
 
 .section-alt {
@@ -52,12 +52,12 @@ h1, h2, h3, h4 {
 
 .eyebrow {
   display: inline-block;
-  font-size: 0.78rem;
+  font-size: 12px;
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.12em;
+  letter-spacing: 1.5px;
   color: #c85a32;
-  margin-bottom: 0.75rem;
+  margin-bottom: 12px;
 }
 
 .page-hero .eyebrow {
@@ -66,17 +66,17 @@ h1, h2, h3, h4 {
 
 .section-header {
   max-width: 680px;
-  margin-bottom: 2.5rem;
+  margin-bottom: 40px;
 }
 
 .section-header h2 {
-  font-size: clamp(1.85rem, 3.2vw, 2.65rem);
-  margin-bottom: 0.8rem;
+  font-size: 42px;
+  margin-bottom: 13px;
 }
 
 .section-header p {
   color: #526057;
-  font-size: 1.02rem;
+  font-size: 16px;
 }
 
 /* Buttons */
@@ -84,9 +84,9 @@ h1, h2, h3, h4 {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 0.82rem 1.55rem;
+  padding: 13px 25px;
   border-radius: 999px;
-  font-size: 0.92rem;
+  font-size: 15px;
   font-weight: 600;
   border: 2px solid transparent;
   cursor: pointer;
@@ -145,31 +145,31 @@ h1, h2, h3, h4 {
 }
 
 .btn-sm {
-  padding: 0.55rem 1.15rem;
-  font-size: 0.84rem;
+  padding: 9px 18px;
+  font-size: 13px;
 }
 
 .btn-group {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.85rem;
+  gap: 14px;
   align-items: center;
 }
 
 .jump-bar {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.6rem;
-  margin-top: 1.75rem;
+  gap: 10px;
+  margin-top: 28px;
 }
 
 .jump-pill {
-  padding: 0.5rem 1.05rem;
+  padding: 8px 17px;
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.14);
   border: 1px solid rgba(255, 255, 255, 0.3);
   color: #ffffff;
-  font-size: 0.85rem;
+  font-size: 14px;
   font-weight: 500;
   transition: background-color 0.25s ease, transform 0.25s ease;
 }
@@ -195,12 +195,12 @@ h1, h2, h3, h4 {
   align-items: center;
   justify-content: space-between;
   min-height: 72px;
-  gap: 1.25rem;
+  gap: 20px;
 }
 
 .brand {
   font-family: Georgia, 'Times New Roman', serif;
-  font-size: 1.4rem;
+  font-size: 22px;
   font-weight: 700;
   color: #16261e;
   flex-shrink: 0;
@@ -210,13 +210,13 @@ h1, h2, h3, h4 {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  gap: 0.3rem;
+  gap: 5px;
 }
 
 .nav-link {
-  padding: 0.48rem 0.88rem;
+  padding: 8px 14px;
   border-radius: 999px;
-  font-size: 0.9rem;
+  font-size: 14px;
   font-weight: 500;
   color: #526057;
   transition: color 0.25s ease, background-color 0.25s ease;
@@ -234,12 +234,12 @@ h1, h2, h3, h4 {
 }
 
 .nav-cta {
-  margin-left: 0.4rem;
+  margin-left: 6px;
 }
 
 /* Page Hero */
 .page-hero {
-  padding: 5rem 0 4.25rem;
+  padding: 80px 0 68px;
   color: #f6f4ef;
   background-color: #16261e;
   background-size: cover;
@@ -247,7 +247,7 @@ h1, h2, h3, h4 {
 }
 
 .hero-exercises {
-  background-image: linear-gradient(105deg, rgba(15, 24, 19, 0.90) 0%, rgba(15, 24, 19, 0.65) 58%, rgba(15, 24, 19, 0.35) 100%), url("https://unsplash.com/photos/man-in-black-t-shirt-and-black-shorts-running-on-road-during-daytime-J154nEkpzlQ");
+  background-image: linear-gradient(105deg, rgba(15, 24, 19, 0.90) 0%, rgba(15, 24, 19, 0.65) 58%, rgba(15, 24, 19, 0.35) 100%), url('https://images.unsplash.com/photo-1728486145245-d4cb0c9c3470?auto=format&fit=crop&w=1600&q=80');
 }
 
 .hero-content {
@@ -255,15 +255,15 @@ h1, h2, h3, h4 {
 }
 
 .page-hero h1 {
-  font-size: clamp(2.2rem, 4.8vw, 3.85rem);
-  margin-bottom: 1.1rem;
+  font-size: 62px;
+  margin-bottom: 18px;
   color: #ffffff;
 }
 
 .hero-lead {
-  font-size: clamp(1.02rem, 1.45vw, 1.18rem);
+  font-size: 19px;
   color: rgba(246, 244, 239, 0.84);
-  margin-bottom: 1.9rem;
+  margin-bottom: 30px;
   max-width: 600px;
 }
 
@@ -271,20 +271,20 @@ h1, h2, h3, h4 {
 .grid-2 {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1.65rem;
+  gap: 26px;
 }
 
 .grid-4 {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 1.25rem;
+  gap: 20px;
 }
 
 .card {
   background-color: #ffffff;
   border: 1px solid rgba(28, 36, 31, 0.11);
   border-radius: 18px;
-  padding: 1.75rem;
+  padding: 28px;
   box-shadow: 0 4px 14px rgba(22, 38, 30, 0.06);
   transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
@@ -296,15 +296,15 @@ h1, h2, h3, h4 {
 
 .card-tag {
   display: inline-block;
-  padding: 0.26rem 0.75rem;
+  padding: 4px 12px;
   border-radius: 999px;
-  font-size: 0.75rem;
+  font-size: 12px;
   font-weight: 700;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.5px;
   text-transform: uppercase;
   background-color: #dce6de;
   color: #16261e;
-  margin-bottom: 0.9rem;
+  margin-bottom: 14px;
 }
 
 .card-tag-warm {
@@ -313,29 +313,29 @@ h1, h2, h3, h4 {
 }
 
 .card h3 {
-  font-size: 1.3rem;
-  margin-bottom: 0.65rem;
+  font-size: 21px;
+  margin-bottom: 10px;
 }
 
 .card p {
   color: #526057;
-  margin-bottom: 0.9rem;
+  margin-bottom: 14px;
 }
 
 .card ul {
   color: #526057;
   display: grid;
-  gap: 0.42rem;
-  font-size: 0.94rem;
+  gap: 7px;
+  font-size: 15px;
 }
 
 .card-actions {
-  margin-top: 1.15rem;
+  margin-top: 18px;
 }
 
 /* Pure CSS Interactive Tabs */
 .css-tabs {
-  margin-top: 1.25rem;
+  margin-top: 20px;
 }
 
 .css-tabs > input[type="radio"] {
@@ -345,16 +345,16 @@ h1, h2, h3, h4 {
 .tab-labels {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.6rem;
-  margin-bottom: 1.5rem;
+  gap: 10px;
+  margin-bottom: 24px;
 }
 
 .tab-labels label {
-  padding: 0.65rem 1.25rem;
+  padding: 10px 20px;
   border-radius: 999px;
   background-color: #ffffff;
   border: 1px solid rgba(28, 36, 31, 0.14);
-  font-size: 0.88rem;
+  font-size: 14px;
   font-weight: 600;
   color: #526057;
   cursor: pointer;
@@ -397,11 +397,11 @@ table {
   width: 100%;
   border-collapse: collapse;
   text-align: left;
-  font-size: 0.94rem;
+  font-size: 15px;
 }
 
 th, td {
-  padding: 0.95rem 1.2rem;
+  padding: 15px 19px;
   border-bottom: 1px solid rgba(28, 36, 31, 0.10);
 }
 
@@ -420,7 +420,7 @@ tr:last-child td {
 .page-pager {
   background-color: #efeae0;
   border-top: 1px solid rgba(28, 36, 31, 0.11);
-  padding: 2.5rem 0;
+  padding: 40px 0;
 }
 
 .pager-inner {
@@ -428,33 +428,33 @@ tr:last-child td {
   flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
-  gap: 1.25rem;
+  gap: 20px;
 }
 
 .site-footer {
   background-color: #18201b;
   color: #f6f4ef;
-  padding: 4rem 0 2.25rem;
+  padding: 64px 0 36px;
 }
 
 .footer-grid {
   display: grid;
   grid-template-columns: 1.4fr 1fr 1fr 1fr;
-  gap: 2.25rem;
-  padding-bottom: 2.5rem;
+  gap: 36px;
+  padding-bottom: 40px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.15);
 }
 
 .footer-brand p {
   color: rgba(246, 244, 239, 0.8);
-  margin-top: 0.75rem;
+  margin-top: 12px;
   max-width: 310px;
-  font-size: 0.92rem;
+  font-size: 15px;
 }
 
 .footer-col h4 {
-  font-size: 1.02rem;
-  margin-bottom: 0.9rem;
+  font-size: 16px;
+  margin-bottom: 14px;
   color: #ffffff;
 }
 
@@ -462,12 +462,12 @@ tr:last-child td {
   list-style: none;
   padding: 0;
   display: grid;
-  gap: 0.55rem;
+  gap: 9px;
 }
 
 .footer-links a {
   color: rgba(246, 244, 239, 0.8);
-  font-size: 0.9rem;
+  font-size: 14px;
 }
 
 .footer-links a:hover {
@@ -475,17 +475,23 @@ tr:last-child td {
 }
 
 .footer-bottom {
-  padding-top: 1.75rem;
+  padding-top: 28px;
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
-  gap: 1rem;
+  gap: 16px;
   color: rgba(246, 244, 239, 0.62);
-  font-size: 0.85rem;
+  font-size: 14px;
 }
 
 /* Responsive */
 @media (max-width: 980px) {
+  .hero h1 {
+    font-size: 48px;
+  }
+  .section-header h2 {
+    font-size: 36px;
+  }
   .grid-4, .footer-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -495,11 +501,11 @@ tr:last-child td {
   .nav-wrap {
     flex-direction: column;
     align-items: flex-start;
-    padding: 0.85rem 0;
+    padding: 14px 0;
   }
   .site-nav {
     width: 100%;
-    gap: 0.4rem;
+    gap: 6px;
   }
   .nav-cta {
     margin-left: 0;
@@ -507,10 +513,19 @@ tr:last-child td {
 }
 
 @media (max-width: 680px) {
+  .hero h1 {
+    font-size: 36px;
+  }
+  .hero-lead {
+    font-size: 16px;
+  }
+  .section-header h2 {
+    font-size: 30px;
+  }
   .grid-2, .grid-4, .footer-grid {
     grid-template-columns: 1fr;
   }
   .section {
-    padding: 3.5rem 0;
+    padding: 56px 0;
   }
 }
