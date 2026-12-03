@@ -254,7 +254,7 @@ h1, h2, h3, h4 {
 }
 
 .hero-workouts {
-  background-image: linear-gradient(105deg, rgba(16, 28, 22, 0.88) 0%, rgba(16, 28, 22, 0.64) 60%, rgba(16, 28, 22, 0.38) 100%), url('images/bg-workouts.jpg');
+  background-image: linear-gradient(105deg, rgba(16, 28, 22, 0.88) 0%, rgba(16, 28, 22, 0.64) 60%, rgba(16, 28, 22, 0.38) 100%), url('https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_jpg/cloudinary-tools-uploads/jhparoi0sjd7ivsgkysi');
 }
 
 .hero-content {
