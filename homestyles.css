@@ -1,4 +1,3 @@
-
 /* VitalRoot — Home Page Styles (Pure CSS3) */
 
 *,
@@ -28,23 +27,23 @@ a {
 }
 
 ul, ol {
-  padding-left: 1.25rem;
+  padding-left: 20px;
 }
 
 h1, h2, h3, h4 {
   font-family: Georgia, 'Times New Roman', serif;
   line-height: 1.2;
   font-weight: 600;
-  letter-spacing: -0.015em;
+  letter-spacing: -0.5px;
 }
 
 .container {
-  width: min(100% - 2.5rem, 1180px);
+  width: min(100% - 40px, 1180px);
   margin-inline: auto;
 }
 
 .section {
-  padding: 4.5rem 0;
+  padding: 72px 0;
 }
 
 .section-alt {
@@ -53,12 +52,12 @@ h1, h2, h3, h4 {
 
 .eyebrow {
   display: inline-block;
-  font-size: 0.78rem;
+  font-size: 12px;
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.12em;
+  letter-spacing: 1.5px;
   color: #c85a32;
-  margin-bottom: 0.75rem;
+  margin-bottom: 12px;
 }
 
 .hero .eyebrow,
@@ -69,17 +68,17 @@ h1, h2, h3, h4 {
 
 .section-header {
   max-width: 680px;
-  margin-bottom: 2.5rem;
+  margin-bottom: 40px;
 }
 
 .section-header h2 {
-  font-size: clamp(1.85rem, 3.2vw, 2.65rem);
-  margin-bottom: 0.8rem;
+  font-size: 42px;
+  margin-bottom: 13px;
 }
 
 .section-header p {
   color: #526057;
-  font-size: 1.02rem;
+  font-size: 16px;
 }
 
 /* Buttons */
@@ -87,9 +86,9 @@ h1, h2, h3, h4 {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 0.82rem 1.55rem;
+  padding: 13px 25px;
   border-radius: 999px;
-  font-size: 0.92rem;
+  font-size: 15px;
   font-weight: 600;
   border: 2px solid transparent;
   cursor: pointer;
@@ -148,14 +147,14 @@ h1, h2, h3, h4 {
 }
 
 .btn-sm {
-  padding: 0.55rem 1.15rem;
-  font-size: 0.84rem;
+  padding: 9px 18px;
+  font-size: 13px;
 }
 
 .btn-group {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.85rem;
+  gap: 14px;
   align-items: center;
 }
 
@@ -174,12 +173,12 @@ h1, h2, h3, h4 {
   align-items: center;
   justify-content: space-between;
   min-height: 72px;
-  gap: 1.25rem;
+  gap: 20px;
 }
 
 .brand {
   font-family: Georgia, 'Times New Roman', serif;
-  font-size: 1.4rem;
+  font-size: 22px;
   font-weight: 700;
   color: #16261e;
   flex-shrink: 0;
@@ -189,13 +188,13 @@ h1, h2, h3, h4 {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  gap: 0.3rem;
+  gap: 5px;
 }
 
 .nav-link {
-  padding: 0.48rem 0.88rem;
+  padding: 8px 14px;
   border-radius: 999px;
-  font-size: 0.9rem;
+  font-size: 14px;
   font-weight: 500;
   color: #526057;
   transition: color 0.25s ease, background-color 0.25s ease;
@@ -213,15 +212,15 @@ h1, h2, h3, h4 {
 }
 
 .nav-cta {
-  margin-left: 0.4rem;
+  margin-left: 6px;
 }
 
 /* Hero Section */
 .hero {
-  min-height: 78vh;
+  min-height: 620px;
   display: flex;
   align-items: center;
-  padding: 5.5rem 0 5rem;
+  padding: 88px 0 80px;
   color: #f6f4ef;
   background-color: #16261e;
   background-size: cover;
@@ -229,7 +228,7 @@ h1, h2, h3, h4 {
 }
 
 .hero-home {
-  background-image: linear-gradient(105deg, rgba(16, 28, 22, 0.90) 0%, rgba(16, 28, 22, 0.68) 52%, rgba(16, 28, 22, 0.34) 100%), url('https://images.unsplash.com/photo-1600618528240-fb9fc964b853?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D');
+  background-image: linear-gradient(105deg, rgba(16, 28, 22, 0.90) 0%, rgba(16, 28, 22, 0.68) 52%, rgba(16, 28, 22, 0.34) 100%), url('https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=1600&q=80');
 }
 
 .hero-content {
@@ -237,24 +236,24 @@ h1, h2, h3, h4 {
 }
 
 .hero h1 {
-  font-size: clamp(2.2rem, 4.8vw, 3.85rem);
-  margin-bottom: 1.1rem;
+  font-size: 62px;
+  margin-bottom: 18px;
   color: #ffffff;
 }
 
 .hero-lead {
-  font-size: clamp(1.02rem, 1.45vw, 1.18rem);
+  font-size: 19px;
   color: rgba(246, 244, 239, 0.84);
-  margin-bottom: 1.9rem;
+  margin-bottom: 30px;
   max-width: 600px;
 }
 
 .hero-stats {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.25rem;
-  margin-top: 2.6rem;
-  padding-top: 1.75rem;
+  gap: 20px;
+  margin-top: 42px;
+  padding-top: 28px;
   border-top: 1px solid rgba(255, 255, 255, 0.16);
   max-width: 560px;
 }
@@ -262,12 +261,12 @@ h1, h2, h3, h4 {
 .stat-item strong {
   display: block;
   font-family: Georgia, 'Times New Roman', serif;
-  font-size: 1.55rem;
+  font-size: 25px;
   color: #ffffff;
 }
 
 .stat-item span {
-  font-size: 0.84rem;
+  font-size: 13px;
   color: rgba(246, 244, 239, 0.8);
 }
 
@@ -275,7 +274,7 @@ h1, h2, h3, h4 {
 .pillar-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1.65rem;
+  gap: 26px;
 }
 
 .pillar-card {
@@ -285,7 +284,7 @@ h1, h2, h3, h4 {
   overflow: hidden;
   display: flex;
   align-items: flex-end;
-  padding: 2rem;
+  padding: 32px;
   color: #ffffff;
   background-size: cover;
   background-position: center;
@@ -313,52 +312,34 @@ h1, h2, h3, h4 {
 }
 
 .pillar-card h3 {
-  font-size: 1.6rem;
-  margin-bottom: 0.55rem;
+  font-size: 26px;
+  margin-bottom: 9px;
   color: #ffffff;
 }
 
 .pillar-card p {
   color: rgba(246, 244, 239, 0.84);
-  font-size: 0.95rem;
-  margin-bottom: 1.25rem;
+  font-size: 15px;
+  margin-bottom: 20px;
   max-width: 440px;
 }
 
-.bg-card-workouts {
-    background-image: url("https://unsplash.com/photos/woman-standing-surrounded-by-exercise-equipment-CQfNt66ttZM");
-}
+.bg-card-workouts { background-image: url('https://images.unsplash.com/photo-1627483298606-cf54c61779a9?auto=format&fit=crop&w=1600&q=80'); }
+.bg-card-exercises { background-image: url('https://images.unsplash.com/photo-1728486145245-d4cb0c9c3470?auto=format&fit=crop&w=1600&q=80'); }
+.bg-card-nutrition { background-image: url('https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1600&q=80'); }
+.bg-card-wellness { background-image: url('https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=1600&q=80'); }
 
-.bg-card-exercises {
-    background-image: url('https://unsplash.com/photos/man-in-black-t-shirt-and-black-shorts-running-on-road-during-daytime-J154nEkpzlQ');
-}
-
-.bg-card-nutrition {
-    background-image: url('https://unsplash.com/photos/a-pile-of-vegetables-and-eggs-on-a-table-Gxr5vwk1V3k');
-}
-
-.bg-card-wellness {
-    background-image: url('https://unsplash.com/photos/woman-walking-on-pathway-during-daytime-mNGaaLeWEp0');
-}
-
-.bg-card {
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    height: 100vh;
-    width: 100vw;
-}
 /* Content Grids & Cards */
 .grid-4 {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 1.25rem;
+  gap: 20px;
 }
 
 .split-grid {
   display: grid;
   grid-template-columns: 1.05fr 0.95fr;
-  gap: 2.75rem;
+  gap: 44px;
   align-items: center;
 }
 
@@ -366,7 +347,7 @@ h1, h2, h3, h4 {
   background-color: #ffffff;
   border: 1px solid rgba(28, 36, 31, 0.11);
   border-radius: 18px;
-  padding: 1.75rem;
+  padding: 28px;
   box-shadow: 0 4px 14px rgba(22, 38, 30, 0.06);
   transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
@@ -389,15 +370,15 @@ h1, h2, h3, h4 {
 
 .card-tag {
   display: inline-block;
-  padding: 0.26rem 0.75rem;
+  padding: 4px 12px;
   border-radius: 999px;
-  font-size: 0.75rem;
+  font-size: 12px;
   font-weight: 700;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.5px;
   text-transform: uppercase;
   background-color: #dce6de;
   color: #16261e;
-  margin-bottom: 0.9rem;
+  margin-bottom: 14px;
 }
 
 .card-tag-warm {
@@ -411,20 +392,20 @@ h1, h2, h3, h4 {
 }
 
 .card h3 {
-  font-size: 1.3rem;
-  margin-bottom: 0.65rem;
+  font-size: 21px;
+  margin-bottom: 10px;
 }
 
 .card p {
   color: #526057;
-  margin-bottom: 0.9rem;
+  margin-bottom: 14px;
 }
 
 .card ul {
   color: #526057;
   display: grid;
-  gap: 0.42rem;
-  font-size: 0.94rem;
+  gap: 7px;
+  font-size: 15px;
 }
 
 .card-dark ul {
@@ -433,7 +414,7 @@ h1, h2, h3, h4 {
 
 /* Full-Bleed Background Band */
 .bg-band {
-  padding: 5rem 0;
+  padding: 80px 0;
   color: #ffffff;
   background-size: cover;
   background-position: center;
@@ -441,14 +422,14 @@ h1, h2, h3, h4 {
 }
 
 .bg-band-planner {
-  background-image: linear-gradient(to right, rgba(16, 28, 22, 0.90), rgba(16, 28, 22, 0.70)), url('https://unsplash.com/photos/a-variety-of-healthy-breakfast-bowls-and-dishes-qk6EjQHVLkY');
+  background-image: linear-gradient(to right, rgba(16, 28, 22, 0.90), rgba(16, 28, 22, 0.70)), url('https://images.unsplash.com/photo-1519671925208-b3e0212f7e60?auto=format&fit=crop&w=1600&q=80');
 }
 
 /* Page Pager & Footer */
 .page-pager {
   background-color: #efeae0;
   border-top: 1px solid rgba(28, 36, 31, 0.11);
-  padding: 2.5rem 0;
+  padding: 40px 0;
 }
 
 .pager-inner {
@@ -456,33 +437,33 @@ h1, h2, h3, h4 {
   flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
-  gap: 1.25rem;
+  gap: 20px;
 }
 
 .site-footer {
   background-color: #18201b;
   color: #f6f4ef;
-  padding: 4rem 0 2.25rem;
+  padding: 64px 0 36px;
 }
 
 .footer-grid {
   display: grid;
   grid-template-columns: 1.4fr 1fr 1fr 1fr;
-  gap: 2.25rem;
-  padding-bottom: 2.5rem;
+  gap: 36px;
+  padding-bottom: 40px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.15);
 }
 
 .footer-brand p {
   color: rgba(246, 244, 239, 0.8);
-  margin-top: 0.75rem;
+  margin-top: 12px;
   max-width: 310px;
-  font-size: 0.92rem;
+  font-size: 15px;
 }
 
 .footer-col h4 {
-  font-size: 1.02rem;
-  margin-bottom: 0.9rem;
+  font-size: 16px;
+  margin-bottom: 14px;
   color: #ffffff;
 }
 
@@ -490,12 +471,12 @@ h1, h2, h3, h4 {
   list-style: none;
   padding: 0;
   display: grid;
-  gap: 0.55rem;
+  gap: 9px;
 }
 
 .footer-links a {
   color: rgba(246, 244, 239, 0.8);
-  font-size: 0.9rem;
+  font-size: 14px;
 }
 
 .footer-links a:hover {
@@ -503,17 +484,23 @@ h1, h2, h3, h4 {
 }
 
 .footer-bottom {
-  padding-top: 1.75rem;
+  padding-top: 28px;
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
-  gap: 1rem;
+  gap: 16px;
   color: rgba(246, 244, 239, 0.62);
-  font-size: 0.85rem;
+  font-size: 14px;
 }
 
 /* Responsive */
 @media (max-width: 980px) {
+  .hero h1 {
+    font-size: 48px;
+  }
+  .section-header h2 {
+    font-size: 36px;
+  }
   .pillar-grid, .split-grid, .grid-4, .footer-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -526,11 +513,11 @@ h1, h2, h3, h4 {
   .nav-wrap {
     flex-direction: column;
     align-items: flex-start;
-    padding: 0.85rem 0;
+    padding: 14px 0;
   }
   .site-nav {
     width: 100%;
-    gap: 0.4rem;
+    gap: 6px;
   }
   .nav-cta {
     margin-left: 0;
@@ -538,14 +525,23 @@ h1, h2, h3, h4 {
 }
 
 @media (max-width: 680px) {
+  .hero h1 {
+    font-size: 36px;
+  }
+  .hero-lead {
+    font-size: 16px;
+  }
+  .section-header h2 {
+    font-size: 30px;
+  }
   .pillar-grid, .grid-4, .split-grid, .footer-grid, .hero-stats {
     grid-template-columns: 1fr;
   }
   .hero {
     min-height: auto;
-    padding: 4.25rem 0 3.75rem;
+    padding: 68px 0 60px;
   }
   .section {
-    padding: 3.5rem 0;
+    padding: 56px 0;
   }
 }
