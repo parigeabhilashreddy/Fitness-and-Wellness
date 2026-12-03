@@ -259,7 +259,7 @@ h1, h2, h3, h4 {
 }
 
 .hero-wellness {
-  background-image: linear-gradient(105deg, rgba(15, 25, 24, 0.88) 0%, rgba(15, 25, 24, 0.64) 58%, rgba(15, 25, 24, 0.38) 100%), url('images/bg-wellness.svg');
+  background-image: linear-gradient(105deg, rgba(15, 25, 24, 0.88) 0%, rgba(15, 25, 24, 0.64) 58%, rgba(15, 25, 24, 0.38) 100%), url('https://unsplash.com/photos/woman-walking-on-pathway-during-daytime-mNGaaLeWEp0');
 }
 
 .hero-content {
